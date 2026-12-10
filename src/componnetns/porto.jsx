@@ -18,48 +18,26 @@ const App = () => {
 
   // Projects Data
   const projects = [
-    { title: 'Rental HS - Modern Car Rental App', desc: 'Modern car rental application with AI integration for personalized recommendations. Built with TypeScript, React 19, and Vite for optimal performance. Features AI assistant, smart filtering, and responsive design.', tech: ['React 19', 'TypeScript', 'Vite', 'AI Integration'], images: ['/rental hs1.png', '/rental hs2.png', '/rental hs3.png', '/rental hs4.png', '/rental hs5.png'], link: 'https://rental-hs.vercel.app/' },
-    { title: 'Kelasku1 - CBT Exam System', desc: 'Computer-Based Test Platform with mobile-first design. Frontend built with Next.js, TypeScript, and Tailwind CSS. Backend with Laravel and MySQL. Features student dashboard, real-time exam interface, automatic scoring, results via email, and admin panel with JWT authentication.', tech: ['Next.js', 'Laravel', 'MySQL', 'TypeScript', 'JWT'], images: ['/cbt 1.png', '/cbt 2.png', '/cbt 3.png', '/cbt 4.png', '/cbt 5.png', '/cbt 6.png', '/cbt 7.png', '/cbt 8.png', '/cbt 9.png', '/cbt 10.png', '/cbt 11.png', '/cbt 12.png', '/cbt 13.png'], link: 'https://kelasku-frontend.vercel.app/' },
-    { title: 'SYStream - Netflix-Inspired Platform', desc: 'Modern film streaming application integrated with TMDB API. Built with React 18, TypeScript, and Vite. Responsive design with custom video player featuring progress tracking and error handling.', tech: ['React 18', 'TypeScript', 'TMDB API', 'Tailwind CSS'], images: ['/movieku.png'], link: 'https://movieku-nine.vercel.app/' },
-    { title: 'Multi-Feature Computer Vision Application', desc: 'Desktop application with CLI and GUI interfaces using Python. Integrated real-time detection modules via webcam: Face, Motion, Emotion, Mask, Pose, Hand Gesture, Age & Gender Detection, and YOLO Object Detection.', tech: ['Python', 'OpenCV', 'YOLO', 'Face Detection'], images: ['/ml.png'], video: '/cv_demo.mp4' },
-    { title: 'Point of Sale (POS) System', desc: 'Fully functional Laravel-based web POS system with sales processing, inventory management, and real-time employee attendance. Generates comprehensive reports for data-informed business analysis.', tech: ['Laravel', 'PHP', 'MySQL'], images: ['/kasir 1.png', '/kasir 2.png', '/kasir 3.png', '/kasir 4.png', '/kasir 5.png', '/kasir 6.png'] },
-    { title: 'Car Rental Website (Full-Stack)', desc: 'Full-stack car rental application using React.js and Node.js/Express.js with secure payment gateway. AI-powered chatbot for 24/7 customer support and pricing recommendation model for optimal rates.', tech: ['React.js', 'Node.js', 'Express.js', 'AI Chatbot'], images: ['/rental 1.png', '/rental 2.png', '/rental 3.png', '/rental 4.png', '/rental 5.png', '/rental 6.png', '/rental 7.png', '/rental 8.png', '/rental 9.png', '/rental 10.png', '/rental 11.png', '/rental 12.png', '/rental 13.png', '/rental 14.png'] },
-    { title: 'E-Commerce Website - Pawon Sekar', desc: 'Food e-commerce website built with PHP and JavaScript. Designed to increase order efficiency by 30% through online ordering system and comprehensive admin dashboard.', tech: ['PHP', 'JavaScript', 'Bootstrap'], images: ['/Pawon.jpg'] },
-    { title: 'Resto Padang Benerang E-Commerce', desc: 'Full-stack e-commerce system using PHP Native and MySQL with dual roles for customers and admins. Features complete reporting module for sales, inventory, and transactions.', tech: ['PHP', 'MySQL', 'Bootstrap'], images: ['/padang benerang.png', '/resto 1.png', '/resto 2.png', '/resto 3.png', '/resto 4.png', '/resto 5.png'] },
-    { title: 'NFT Creation & Publishing', desc: 'Designed and published Non-Fungible Tokens (NFTs) as part of Web3 project. Includes asset design and deployment on blockchain platforms with interactive features.', tech: ['Web3', 'Blockchain', 'NFT'], images: ['/NFT.jpg'] },
-    { title: 'Generated 2D Animation', desc: 'Developed code-generated 2D animations using programming for interactive visual exploration and experimentation.', tech: ['JavaScript', 'Canvas API'], images: ['/kodok.jpg'] },
+    { title: 'Social App', desc: 'Social application built with React 19 — validated auth flows, an API-driven newsfeed, post management and skeleton loaders.', tech: ['React 19', 'Tailwind CSS', 'Axios', 'React Router', 'React Hook Form', 'Zod'], images: ['/social-app.jpg'], link: 'https://social-app-bay-one.vercel.app/' },
+    { title: 'Adasah', desc: 'Arabic photography blog platform with a fully responsive RTL layout, filtering, pagination and interactive article pages.', tech: ['React 19', 'Tailwind CSS', 'Framer Motion', 'Vite'], images: ['/adasah.jpg'], link: 'https://adasa-rose.vercel.app/' },
+    { title: 'FreshCart', desc: 'E-commerce website built with Next.js 16, TypeScript, Redux Toolkit, NextAuth and shadcn.', tech: ['Next.js 16', 'TypeScript', 'Redux Toolkit', 'NextAuth', 'shadcn'], images: ['/freshcart.jpg'], link: 'https://fresh-cart-website-sooty.vercel.app/' },
+    { title: 'NGen Academy Website', desc: "Kids' coding academy website, built end-to-end by Ahmed as Full-Stack Developer.", tech: ['Next.js 16', 'NextAuth', 'MongoDB'], images: ['/ngen-academy.jpg'], link: 'https://ngenacademy.io' },
+    { title: 'Kayfa Academy Website', desc: "Kayfa Academy's website, developed and maintained by Ahmed as Full-Stack Developer.", tech: ['React.js', 'TypeScript', 'Node.js'], images: ['/kayfa-academy.jpg'], link: 'https://kayfa.io' },
   ];
 
   // Skills Data
   const skillCategories = [
     { title: 'Frontend', skills: ['React.js', 'React 19', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Bootstrap', 'HTML5', 'CSS3'] },
-    { title: 'Backend', skills: ['Node.js', 'Express.js', 'Laravel', 'PHP', 'Python', 'MySQL', 'SQL', 'Ruby on Rails'] },
-    { title: 'AI & CV', skills: ['Python', 'YOLO', 'OpenCV', 'Face Detection', 'Emotion Detection', 'Pose Detection'] },
-    { title: 'Tools & Tech', skills: ['Git/GitHub', 'VS Code', 'Vite', 'Postman', 'Laragon', 'Blender', 'Adobe Illustrator'] },
+    { title: 'Backend', skills: ['Node.js', 'Express.js', 'Laravel', 'PHP', 'Python', 'MySQL', 'SQL', 'MongoDB'] },
+    { title: 'Databases', skills: ['MongoDB', 'MySQL', 'SQL', 'Mongoose', 'Database Design'] },
+    { title: 'Tools & Tech', skills: ['Git/GitHub', 'VS Code', 'Postman', 'Vite', 'npm'] },
   ];
 
-  // Certificates Data
-  const certificates = [
-    { title: "Aptitude Test", issuer: "LEPKom UG", date: "July 2025", image: "/certificates/Aptitude Test.png", description: "Professional aptitude assessment test demonstrating analytical and problem-solving capabilities.", type: "Testing" },
-    { title: "Creating Business Intelligence", issuer: "MySkill", date: "May 2025", image: "/certificates/Creating Business Intelligence.png", description: "Advanced business intelligence concepts, data analytics, and strategic decision-making tools.", type: "Analytics" },
-    { title: "Data Preparation for Business Processes", issuer: "MySkill", date: "September 2024", image: "/certificates/Data Preparation for Business Processes.png", description: "Data management and preparation techniques for business process optimization.", type: "Data" },
-    { title: "Java for Intermediate", issuer: "LEPKom UG", date: "August 2024", image: "/certificates/JAVA FOR INTERMEDIATE.png", description: "Intermediate Java programming covering advanced OOP concepts and design patterns.", type: "Programming" },
-    { title: "Wide Area Network Using Cisco Router for Intermediate", issuer: "LEPKom UG", date: "February 2024", image: "/certificates/WIDE AREA NETWORK USING CISCO ROUTER FOR INTERMEDIATE.png", description: "Advanced networking concepts using Cisco routers for enterprise infrastructure.", type: "Networking" },
-    { title: "Java Programming for Beginner", issuer: "LEPKom UG", date: "August 2023", image: "/certificates/JAVA PROGRAMMING FOR BEGINNER.png", description: "Foundational Java programming covering core concepts and object-oriented principles.", type: "Programming" },
-    { title: "Building Website using HTML 5", issuer: "LEPKom UG", date: "May 2023", image: "/certificates/Building Website using HTML 5.png", description: "Modern web development using HTML5 and responsive design principles.", type: "Web Development" },
-    { title: "Local Area Network Using Cisco Router", issuer: "LEPKom UG", date: "February 2023", image: "/certificates/LOCAL AREA NETWORK USING CISCO ROUTER.png", description: "LAN setup and configuration using Cisco routing equipment.", type: "Networking" },
-    { title: "Fundamental Desktop Programming", issuer: "LEPKom UG", date: "August 2022", image: "/certificates/FUNDAMENTAL DESKTOP PROGRAMMING.png", description: "Basic desktop application development fundamentals and best practices.", type: "Programming" },
-    { title: "Fundamental Networking", issuer: "LEPKom UG", date: "N/A", image: "/certificates/FUNDAMENTAL NETWORKING.png", description: "Network fundamentals including protocols, architectures, and communication.", type: "Networking" },
-    { title: "Introduction to Figma", issuer: "Self-Learning", date: "2024", image: "/certificates/introduction figma.png", description: "UI/UX design fundamentals using Figma design tool.", type: "Design" },
-    { title: "Figma Tools", issuer: "Self-Learning", date: "2024", image: "/certificates/figmaa tools.png", description: "Advanced Figma tools and features for professional design workflows.", type: "Design" },
-    { title: "Introduction to Looker Studio", issuer: "Google", date: "2024", image: "/certificates/introduction looker studio.png", description: "Data visualization and business intelligence using Google Looker Studio.", type: "Analytics" },
-    { title: "MSIB Certificate", issuer: "Kampus Merdeka", date: "2024", image: "/certificates/studi independent.png", description: "Independent learning program certificate from Kampus Merdeka initiative.", type: "Achievement" },
-  ];
 
   // Initialize Scroll Spy
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['home', 'about', 'projects', 'skills', 'certificates', 'contact'];
+      const sections = ['home', 'about', 'projects', 'skills', 'contact'];
       const scrollY = window.scrollY + 200;
 
       sections.forEach(sec => {
@@ -91,16 +69,16 @@ const App = () => {
   };
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText('yogacode86@gmail.com');
+    navigator.clipboard.writeText('AhmedAdelgxhero@gmail.com');
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
 
   const handleDownloadCV = () => {
-    const fileName = 'CV_Yoga_Krisna_Utama.pdf';
+    const fileName = 'Ahmed-Adel-CV.pdf';
     const link = document.createElement('a');
     link.href = `/${fileName}`;
-    link.download = 'CV_Yoga Krisna Utama.pdf';
+    link.download = 'Ahmed-Adel-CV.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -302,7 +280,7 @@ const App = () => {
                 marginBottom: '2.5rem',
                 maxWidth: '600px'
               }}>
-                I am <strong style={{ color: 'white' }}>Yoga Krisna Utama</strong>, an Information Systems graduate from Gunadarma University (GPA: 3.60/4.00) with proven expertise in <span style={{ color: '#60a5fa' }}>Full-Stack Web Development</span> and <span style={{ color: '#a78bfa' }}>AI Integration</span>. Passionate about merging software engineering with machine learning to create intelligent solutions.
+                I am <strong style={{ color: 'white' }}>Ahmed Adel Abd Elhameed</strong>, a Computer Science graduate from Zagazig University (GPA: 3.0/4.0) and <span style={{ color: '#60a5fa' }}>Full-Stack Developer at Kayfa Academy</span>, building scalable, responsive web applications with <span style={{ color: '#a78bfa' }}>React.js, TypeScript and Node.js</span>.
               </p>
 
               {/* 4. Action Buttons */}
@@ -407,7 +385,7 @@ const App = () => {
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                     <circle cx="12" cy="10" r="3" />
                   </svg>
-                  North Bekasi, Indonesia
+                  10th of Ramadan City, Egypt
                 </div>
                 
               </div>
@@ -475,8 +453,8 @@ const App = () => {
                     aspectRatio: '4 / 5'
                   }}>
                     <img 
-                      src="/yoga.jpg" 
-                      alt="Yoga Krisna Utama" 
+                      src="/profile-photo.jpg" 
+                      alt="Ahmed Adel Abd Elhameed" 
                       style={{
                         width: '100%',
                         height: '100%',
@@ -517,12 +495,12 @@ const App = () => {
                           fontWeight: 'bold',
                           color: 'white',
                           marginBottom: '0.25rem'
-                        }}>Yoga Krisna Utama</h3>
+                        }}>Ahmed Adel Abd Elhameed</h3>
                         <p style={{
                           color: '#60a5fa',
                           fontSize: '0.875rem',
                           fontWeight: 500
-                        }}>Full-Stack Web Developer</p>
+                        }}>Full-Stack Developer at Kayfa Academy</p>
                       </div>
                       <div style={{
                         width: '48px',
@@ -589,7 +567,7 @@ const App = () => {
                       fontSize: '1.125rem',
                       fontWeight: 'bold',
                       color: 'white'
-                    }}>3.60 <span style={{ color: '#64748b', fontSize: '0.875rem' }}>/ 4.0</span></div>
+                    }}>3.0 <span style={{ color: '#64748b', fontSize: '0.875rem' }}>/ 4.0</span></div>
                   </div>
                 </div>
 
@@ -646,7 +624,7 @@ const App = () => {
             fontWeight: 500,
             color: '#a5b4fc',
             letterSpacing: '0.05em'
-          }}>Information Systems Graduate</span>
+          }}>Computer Science Graduate</span>
               </div>
 
               <h2 className="section-title" style={{ marginBottom: '0' }}>
@@ -660,16 +638,14 @@ const App = () => {
             <div className="bento-item glass-card" style={{ gridColumn: 'span 12' }} data-aos="fade-up">
               <h3 className="about-heading">Who Am I?</h3>
               <p className="about-text mt-3">
-                A passionate technology enthusiast from Gunadarma University with a 3.60 GPA. I don't just write code—
-                I solve real-world problems. My expertise bridges robust backend logic with interactive frontend interfaces,
-                enhanced with AI integration. I'm committed to continuous learning and creating digital solutions that matter.
+                Full-Stack Developer with hands-on experience building scalable, responsive and user-friendly web applications. Skilled in React.js, TypeScript, Node.js, Express.js and RESTful APIs, with database integration using MongoDB and MySQL. Experienced in front-end interfaces, back-end services, authentication systems, CRUD operations and API integrations — with a focus on clean code, application architecture and modern web development practices.
               </p>
             </div>
 
             {/* GPA KPI Card */}
             <div className="bento-item glass-card" style={{ gridColumn: 'span 4', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', minHeight: '200px' }} data-aos="fade-up" data-aos-delay="100">
               <div className="about-stat">
-                <div className="about-stat-number">3.6</div>
+                <div className="about-stat-number">3.0</div>
                 <div className="about-stat-label">GPA Score</div>
               </div>
             </div>
@@ -678,9 +654,9 @@ const App = () => {
             <div className="bento-item glass-card" style={{ gridColumn: 'span 4' }} data-aos="fade-up" data-aos-delay="150">
               <h4 className="about-heading">Experience</h4>
               <ul className="list-unstyled about-text mt-3">
-                <li className="mb-3"><strong>NFT Development</strong> • Web3 Project</li>
-                <li className="mb-3"><strong>Event Management</strong> • Provalliant</li>
-                <li><strong>KPPS Officer</strong> • 2024 Election</li>
+                <li className="mb-3"><strong>Full-Stack Developer</strong> • Kayfa Academy — Apr 2026–Present</li>
+                <li className="mb-3"><strong>Full-Stack Developer (Part-Time)</strong> • TechVision — Jun 2025–Jan 2026</li>
+                <li><strong>Technical Support (Front-End)</strong> • SEF Academy — Jan–Nov 2024</li>
               </ul>
             </div>
 
@@ -751,7 +727,7 @@ const App = () => {
                 Featured <span style={{ background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>Projects</span>
               </h2>
             </div>
-            <a href="https://github.com/Babayaga4523" target="_blank" rel="noopener noreferrer" className="github-btn">
+            <a href="https://github.com/Ahmed-adel23" target="_blank" rel="noopener noreferrer" className="github-btn">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V21" />
               </svg>
@@ -849,7 +825,7 @@ const App = () => {
               Technical <span style={{ background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>Arsenal</span>
             </h2>
             <p style={{ color: '#94a3b8', fontSize: '1rem', marginTop: '1rem', maxWidth: '600px', margin: '1rem auto 0', lineHeight: 1.6 }}>
-              A comprehensive suite of technologies optimized for scalable web applications and intelligent computer vision systems.
+              A comprehensive suite of technologies optimized for scalable, modern web applications.
             </p>
           </div>
 
@@ -898,7 +874,7 @@ const App = () => {
                     </div>
                     <div className="skill-header-text">
                       <h4 className="skill-category-title">{category.title}</h4>
-                      <p className="skill-category-desc">{idx === 0 ? 'Building immersive & responsive UIs' : idx === 1 ? 'Scalable logic & secure APIs' : idx === 2 ? 'Computer Vision & Intelligent Systems' : 'DevOps, Version Control & Design'}</p>
+                      <p className="skill-category-desc">{idx === 0 ? 'Building immersive & responsive UIs' : idx === 1 ? 'Scalable logic & secure APIs' : idx === 2 ? 'Data storage, modeling & access' : 'DevOps, Version Control & Design'}</p>
                     </div>
                   </div>
 
@@ -907,105 +883,6 @@ const App = () => {
                     {category.skills.map((skill, i) => (
                       <span key={i} className="skill-item">{skill}</span>
                     ))}
-                  </div>
-                </div>
-              </Col>
-            ))}
-          </Row>
-        </Container>
-      </section>
-
-      {/* --- CERTIFICATES SECTION: "The Trust Vault" --- */}
-      <section id="certificates">
-        <Container>
-          {/* Header Section */}
-          <div style={{ textAlign: 'center', marginBottom: '4rem', position: 'relative', zIndex: 2 }}>
-            <span style={{ color: '#6366f1', fontSize: '0.85rem', fontWeight: 600, letterSpacing: '1.5px', textTransform: 'uppercase', display: 'block', marginBottom: '1rem' }}>
-              Qualifications
-            </span>
-            <h2 className="section-title mb-0">
-              Certified <span style={{ background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>Expertise</span>
-            </h2>
-          </div>
-
-          {/* Certificate Cards Grid */}
-          <Row className="g-4" style={{ position: 'relative', zIndex: 2 }}>
-            {certificates.map((cert, idx) => (
-              <Col lg={4} md={6} key={idx} className="d-flex">
-                <div 
-                  className="cert-card group w-100"
-                  onClick={() => handleCertificateClick(cert)}
-                  role="button"
-                  tabIndex="0"
-                  style={{
-                    display: 'flex',
-                    flexDirection: 'column',
-                    height: '100%',
-                    background: 'rgba(15, 23, 42, 0.6)',
-                    backdropFilter: 'blur(12px)',
-                    border: '1px solid rgba(99, 102, 241, 0.2)',
-                    borderRadius: '16px',
-                    overflow: 'hidden',
-                    cursor: 'pointer',
-                    transition: 'all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1)',
-                    position: 'relative'
-                  }}
-                  onMouseEnter={(e) => {
-                    e.currentTarget.style.borderColor = 'rgba(99, 102, 241, 0.5)';
-                    e.currentTarget.style.boxShadow = '0 20px 40px rgba(99, 102, 241, 0.2)';
-                    e.currentTarget.style.transform = 'translateY(-8px)';
-                  }}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = 'rgba(99, 102, 241, 0.2)';
-                    e.currentTarget.style.boxShadow = 'none';
-                    e.currentTarget.style.transform = 'translateY(0)';
-                  }}
-                >
-                  {/* Certificate Image */}
-                  <div style={{
-                    width: '100%',
-                    height: '200px',
-                    overflow: 'hidden',
-                    position: 'relative',
-                    background: '#1e293b',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center'
-                  }}>
-                    <img 
-                      src={cert.image}
-                      alt={cert.title}
-                      style={{
-                        width: '100%',
-                        height: '100%',
-                        objectFit: 'cover',
-                        transition: 'transform 0.3s ease-out'
-                      }}
-                      onMouseEnter={(e) => {
-                        e.target.style.transform = 'scale(1.08)';
-                      }}
-                      onMouseLeave={(e) => {
-                        e.target.style.transform = 'scale(1)';
-                      }}
-                      onError={(e) => {
-                        e.target.style.display = 'none';
-                      }}
-                    />
-                  </div>
-
-                  {/* Certificate Info */}
-                  <div style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', flex: 1 }}>
-                    <div style={{ fontSize: '0.75rem', fontWeight: 'bold', color: '#6366f1', marginBottom: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
-                      {cert.type}
-                    </div>
-                    <h4 style={{ fontSize: '1.125rem', fontWeight: 'bold', color: 'white', lineHeight: 1.4, marginBottom: '1rem', transition: 'color 0.3s ease' }} className="cert-title">
-                      {cert.title}
-                    </h4>
-                    <p style={{ fontSize: '0.875rem', color: '#94a3b8', display: 'flex', alignItems: 'center', gap: '0.5rem', margin: 0, flexWrap: 'wrap', marginTop: 'auto' }}>
-                      <span>{cert.issuer}</span>
-                      <span style={{ width: '4px', height: '4px', background: '#475569', borderRadius: '50%' }} />
-                      <span>{cert.date}</span>
-                    </p>
                   </div>
                 </div>
               </Col>
@@ -1034,7 +911,7 @@ const App = () => {
                   </h2>
                   
                   <p style={{ fontSize: '1.125rem', color: '#cbd5e1', marginBottom: '2.5rem', textAlign: 'center', maxWidth: '600px', margin: '0 auto 2.5rem', lineHeight: 1.7 }}>
-                    Whether it's an AI-integrated platform, a full-stack application, or an innovative Web3 project, 
+                    Whether it's a full-stack application, an e-commerce platform, or an educational product, 
                     I'm ready to bring your vision to life. Let's create something remarkable together.
                   </p>
 
@@ -1067,7 +944,7 @@ const App = () => {
                     </button>
 
                     <a 
-                      href="https://wa.me/6281294743876?text=Hi%20Yoga" 
+                      href="https://wa.me/201098414634?text=Hi%20Ahmed" 
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="contact-btn-secondary"
@@ -1086,7 +963,7 @@ const App = () => {
                             <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
                           </svg>
                         ),
-                        href: 'https://linkedin.com/in/yoga-utama',
+                        href: 'https://www.linkedin.com/in/ahmed-adel-abd-elhameed-215503283/',
                         label: 'LinkedIn'
                       },
                       {
@@ -1095,7 +972,7 @@ const App = () => {
                             <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                           </svg>
                         ),
-                        href: 'https://github.com/Babayaga4523',
+                        href: 'https://github.com/Ahmed-adel23',
                         label: 'GitHub'
                       }
                     ].map((social, i) => (
@@ -1118,7 +995,7 @@ const App = () => {
 
               {/* Copyright Footer */}
               <div className="contact-copyright">
-                © {new Date().getFullYear()} Yoga Krisna Utama. All rights reserved.
+                © {new Date().getFullYear()} Ahmed Adel Abd Elhameed. All rights reserved.
               </div>
             </Col>
           </Row>
