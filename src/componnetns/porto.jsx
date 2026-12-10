@@ -244,7 +244,7 @@ const App = () => {
                 marginBottom: '2.5rem',
                 maxWidth: '600px'
               }}>
-                I am <strong style={{ color: 'white' }}>Ahmed Adel Abd Elhameed</strong>, a Computer Science graduate from Zagazig University (GPA: 3.0/4.0) and <span style={{ color: '#60a5fa' }}>Full-Stack Developer at Kayfa Academy</span>, building scalable, responsive web applications with <span style={{ color: '#a78bfa' }}>React.js, TypeScript and Node.js</span>.
+                I am <strong style={{ color: 'white' }}>Ahmed Adel Abd Elhameed</strong>, a Computer Science graduate from Zagazig University (GPA: 3.0/4.0) and <span style={{ color: '#60a5fa' }}>Full-Stack Developer at Kayfa Academy</span>, building scalable, responsive web applications with <span style={{ color: '#60a5fa' }}>React.js, TypeScript and Node.js</span>.
               </p>
 
               {/* 4. Action Buttons */}
@@ -345,7 +345,7 @@ const App = () => {
                 flexWrap: 'wrap'
               }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6366f1" strokeWidth="2">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" strokeWidth="2">
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                     <circle cx="12" cy="10" r="3" />
                   </svg>
@@ -555,8 +555,8 @@ const App = () => {
           paddingTop: '0.5rem',
           paddingBottom: '0.5rem',
           borderRadius: '100px',
-          background: 'rgba(99, 102, 241, 0.1)',
-          border: '1px solid rgba(99, 102, 241, 0.3)',
+          background: 'rgba(59, 130, 246, 0.1)',
+          border: '1px solid rgba(59, 130, 246, 0.3)',
           backdropFilter: 'blur(12px)',
           marginBottom: '1rem'
               }}>
@@ -571,7 +571,7 @@ const App = () => {
               position: 'absolute',
               inset: 0,
               borderRadius: '50%',
-              background: '#6366f1',
+              background: '#3b82f6',
               opacity: 0.75
             }} />
             <span style={{
@@ -580,13 +580,13 @@ const App = () => {
               borderRadius: '50%',
               height: '8px',
               width: '8px',
-              background: '#6366f1'
+              background: '#3b82f6'
             }} />
           </span>
           <span style={{
             fontSize: '0.875rem',
             fontWeight: 500,
-            color: '#a5b4fc',
+            color: '#93c5fd',
             letterSpacing: '0.05em'
           }}>Computer Science Graduate</span>
               </div>
@@ -652,8 +652,8 @@ const App = () => {
                 paddingTop: '0.5rem',
                 paddingBottom: '0.5rem',
                 borderRadius: '100px',
-                background: 'rgba(99, 102, 241, 0.1)',
-                border: '1px solid rgba(99, 102, 241, 0.3)',
+                background: 'rgba(59, 130, 246, 0.1)',
+                border: '1px solid rgba(59, 130, 246, 0.3)',
                 backdropFilter: 'blur(12px)',
                 marginBottom: '1rem'
               }}>
@@ -668,7 +668,7 @@ const App = () => {
                     position: 'absolute',
                     inset: 0,
                     borderRadius: '50%',
-                    background: '#6366f1',
+                    background: '#3b82f6',
                     opacity: 0.75
                   }} />
                   <span style={{
@@ -677,13 +677,13 @@ const App = () => {
                     borderRadius: '50%',
                     height: '8px',
                     width: '8px',
-                    background: '#6366f1'
+                    background: '#3b82f6'
                   }} />
                 </span>
                 <span style={{
                   fontSize: '0.875rem',
                   fontWeight: 500,
-                  color: '#a5b4fc',
+                  color: '#93c5fd',
                   letterSpacing: '0.05em'
                 }}>Showcase</span>
               </div>
@@ -774,14 +774,14 @@ const App = () => {
                         position: 'absolute',
                         top: 16,
                         left: 16,
-                        background: 'rgba(168, 85, 247, 0.2)',
+                        background: 'rgba(59, 130, 246, 0.2)',
                         backdropFilter: 'blur(12px)',
-                        color: '#c4b5fd',
+                        color: '#93c5fd',
                         fontSize: '0.7rem',
                         fontWeight: 700,
                         padding: '6px 12px',
                         borderRadius: '100px',
-                        border: '1px solid rgba(168, 85, 247, 0.4)',
+                        border: '1px solid rgba(59, 130, 246, 0.4)',
                         display: 'flex',
                         alignItems: 'center',
                         gap: '0.4rem',
@@ -810,7 +810,7 @@ const App = () => {
                         <span style={{ fontSize: '0.85rem', color: '#cbd5e1' }}>{project.frontend.join(' · ')}</span>
                       </div>
                       <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.5rem', flexWrap: 'wrap' }}>
-                        <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#a78bfa', textTransform: 'uppercase', letterSpacing: '0.5px', minWidth: '64px' }}>Backend</span>
+                        <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#60a5fa', textTransform: 'uppercase', letterSpacing: '0.5px', minWidth: '64px' }}>Backend</span>
                         <span style={{ fontSize: '0.85rem', color: '#cbd5e1' }}>{project.backend ? project.backend.join(' · ') : 'Static site — client-side only'}</span>
                       </div>
                     </div>
@@ -833,7 +833,7 @@ const App = () => {
         <Container>
           {/* Header */}
           <div style={{ textAlign: 'center', marginBottom: '4rem', position: 'relative', zIndex: 2 }}>
-            <span style={{ color: '#6366f1', fontSize: '0.85rem', fontWeight: 600, letterSpacing: '1.5px', textTransform: 'uppercase', display: 'block', marginBottom: '1rem' }}>
+            <span style={{ color: '#60a5fa', fontSize: '0.85rem', fontWeight: 600, letterSpacing: '1.5px', textTransform: 'uppercase', display: 'block', marginBottom: '1rem' }}>
               Expertise
             </span>
             <h2 className="section-title mb-0">
@@ -860,7 +860,7 @@ const App = () => {
                         </svg>
                       )}
                       {idx === 1 && (
-                        <svg viewBox="0 0 24 24" fill="none" stroke="#a78bfa" strokeWidth="2" style={{ width: '24px', height: '24px' }}>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#60a5fa" strokeWidth="2" style={{ width: '24px', height: '24px' }}>
                           <ellipse cx="12" cy="5" rx="9" ry="3" />
                           <path d="M3 5v14a9 3 0 0 0 18 0V5" />
                           <path d="M3 12a9 3 0 0 0 18 0" />
@@ -1208,7 +1208,7 @@ const App = () => {
                   {/* Header: Issuer */}
                   <div className="cert-header">
                     <div className="issuer-badge">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" style={{ color: '#a78bfa' }}>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" style={{ color: '#60a5fa' }}>
                         <circle cx="12" cy="8" r="7" />
                         <polyline points="8 14 12 17 16 14" />
                       </svg>
