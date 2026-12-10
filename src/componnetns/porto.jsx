@@ -752,13 +752,7 @@ const App = () => {
                     <img src={project.images[0]} alt={project.title} className="project-img" />
                     <div className="img-overlay"></div>
                     
-                    {/* Badge */}
-                    <div className="project-card-badge">
-                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                        <path d="M12 2L15.09 8.26H22L17.41 12.04L19.5 18.26L12 14.47L4.5 18.26L6.59 12.04L2 8.26H8.91L12 2Z" />
-                      </svg>
-                      {project.badge}
-                    </div>
+                    {/* Badges are baked into the mockup image (category top-left, Featured top-right) */}
 
                     {/* AI Badge for specific projects */}
                     {(project.title.includes('Rental') || project.title.includes('Computer Vision')) && (
