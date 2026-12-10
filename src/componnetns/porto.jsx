@@ -18,11 +18,11 @@ const App = () => {
 
   // Projects Data
   const projects = [
-    { title: 'Kayfa Academy Website', desc: "Kayfa Academy's website, developed and maintained by Ahmed as Full-Stack Developer.", tech: ['React.js', 'TypeScript', 'Node.js', 'REST APIs', 'JWT Auth', 'MongoDB'], frontend: ['React.js', 'TypeScript'], backend: ['Node.js', 'REST APIs', 'JWT Auth', 'MongoDB'], images: ['/kayfa-academy.jpg'], link: 'https://kayfa.io' },
-    { title: 'NGen Academy Website', desc: "Kids' coding academy website, built end-to-end by Ahmed as Full-Stack Developer.", tech: ['Next.js 16', 'Tailwind CSS', 'NextAuth', 'MongoDB', 'REST APIs'], frontend: ['Next.js 16', 'Tailwind CSS'], backend: ['NextAuth', 'MongoDB', 'REST APIs'], images: ['/ngen-academy.jpg'], link: 'https://ngenacademy.io' },
-    { title: 'Social App', desc: 'Social application built with React 19 — validated auth flows, an API-driven newsfeed, post management and skeleton loaders.', tech: ['React 19', 'Tailwind CSS', 'Axios', 'React Router', 'React Hook Form', 'Zod'], frontend: ['React 19', 'Tailwind CSS'], backend: ['REST API', 'JWT Auth'], images: ['/social-app.jpg'], link: 'https://social-app-bay-one.vercel.app/' },
-    { title: 'Adasah', desc: 'Arabic photography blog platform with a fully responsive RTL layout, filtering, pagination and interactive article pages.', tech: ['React 19', 'Tailwind CSS', 'Framer Motion', 'Vite'], frontend: ['React 19', 'Tailwind CSS', 'Framer Motion'], backend: null, images: ['/adasah.jpg'], link: 'https://adasa-rose.vercel.app/' },
-    { title: 'FreshCart', desc: 'E-commerce website built with Next.js 16, TypeScript, Redux Toolkit, NextAuth and shadcn.', tech: ['Next.js 16', 'TypeScript', 'Redux Toolkit', 'NextAuth', 'shadcn'], frontend: ['Next.js 16', 'TypeScript', 'Redux Toolkit'], backend: ['Next.js API Routes', 'NextAuth'], images: ['/freshcart.jpg'], link: 'https://fresh-cart-website-sooty.vercel.app/' },
+    { title: 'Kayfa Academy Website', desc: "Kayfa Academy's website, developed and maintained by Ahmed as Full-Stack Developer.", badge: 'Full-Stack', tech: ['React.js', 'TypeScript', 'Node.js', 'REST APIs', 'JWT Auth', 'MongoDB'], frontend: ['React.js', 'TypeScript'], backend: ['Node.js', 'REST APIs', 'JWT Auth', 'MongoDB'], images: ['/kayfa-academy.jpg'], link: 'https://kayfa.io' },
+    { title: 'NGen Academy Website', desc: "Kids' coding academy website, built end-to-end by Ahmed as Full-Stack Developer.", badge: 'Full-Stack', tech: ['Next.js 16', 'Tailwind CSS', 'NextAuth', 'MongoDB', 'REST APIs'], frontend: ['Next.js 16', 'Tailwind CSS'], backend: ['NextAuth', 'MongoDB', 'REST APIs'], images: ['/ngen-academy.jpg'], link: 'https://ngenacademy.io' },
+    { title: 'Social App', desc: 'Social application built with React 19 — validated auth flows, an API-driven newsfeed, post management and skeleton loaders.', badge: 'Full-Stack', tech: ['React 19', 'Tailwind CSS', 'Axios', 'React Router', 'React Hook Form', 'Zod'], frontend: ['React 19', 'Tailwind CSS'], backend: ['REST API', 'JWT Auth'], images: ['/social-app.jpg'], link: 'https://social-app-bay-one.vercel.app/' },
+    { title: 'Adasah', desc: 'Arabic photography blog platform with a fully responsive RTL layout, filtering, pagination and interactive article pages.', badge: 'Frontend', tech: ['React 19', 'Tailwind CSS', 'Framer Motion', 'Vite'], frontend: ['React 19', 'Tailwind CSS', 'Framer Motion'], backend: null, images: ['/adasah.jpg'], link: 'https://adasa-rose.vercel.app/' },
+    { title: 'FreshCart', desc: 'E-commerce website built with Next.js 16, TypeScript, Redux Toolkit, NextAuth and shadcn.', badge: 'Full-Stack', tech: ['Next.js 16', 'TypeScript', 'Redux Toolkit', 'NextAuth', 'shadcn'], frontend: ['Next.js 16', 'TypeScript', 'Redux Toolkit'], backend: ['Next.js API Routes', 'NextAuth'], images: ['/freshcart.jpg'], link: 'https://fresh-cart-website-sooty.vercel.app/' },
   ];
 
   // Skills Data
@@ -757,7 +757,7 @@ const App = () => {
                       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                         <path d="M12 2L15.09 8.26H22L17.41 12.04L19.5 18.26L12 14.47L4.5 18.26L6.59 12.04L2 8.26H8.91L12 2Z" />
                       </svg>
-                      {project.tech[0]}
+                      {project.badge}
                     </div>
 
                     {/* AI Badge for specific projects */}
