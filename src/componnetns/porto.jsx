@@ -59,11 +59,6 @@ const App = () => {
     setShowModal(true);
   };
 
-  const handleCertificateClick = (certificate) => {
-    setSelectedCertificate(certificate);
-    setShowCertificateModal(true);
-  };
-
   const scrollTo = (id) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
   };
