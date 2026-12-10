@@ -18,11 +18,11 @@ const App = () => {
 
   // Projects Data
   const projects = [
-    { title: 'Social App', desc: 'Social application built with React 19 — validated auth flows, an API-driven newsfeed, post management and skeleton loaders.', tech: ['React 19', 'Tailwind CSS', 'Axios', 'React Router', 'React Hook Form', 'Zod'], images: ['/social-app.jpg'], link: 'https://social-app-bay-one.vercel.app/' },
-    { title: 'Adasah', desc: 'Arabic photography blog platform with a fully responsive RTL layout, filtering, pagination and interactive article pages.', tech: ['React 19', 'Tailwind CSS', 'Framer Motion', 'Vite'], images: ['/adasah.jpg'], link: 'https://adasa-rose.vercel.app/' },
-    { title: 'FreshCart', desc: 'E-commerce website built with Next.js 16, TypeScript, Redux Toolkit, NextAuth and shadcn.', tech: ['Next.js 16', 'TypeScript', 'Redux Toolkit', 'NextAuth', 'shadcn'], images: ['/freshcart.jpg'], link: 'https://fresh-cart-website-sooty.vercel.app/' },
-    { title: 'NGen Academy Website', desc: "Kids' coding academy website, built end-to-end by Ahmed as Full-Stack Developer.", tech: ['Next.js 16', 'NextAuth', 'MongoDB'], images: ['/ngen-academy.jpg'], link: 'https://ngenacademy.io' },
-    { title: 'Kayfa Academy Website', desc: "Kayfa Academy's website, developed and maintained by Ahmed as Full-Stack Developer.", tech: ['React.js', 'TypeScript', 'Node.js'], images: ['/kayfa-academy.jpg'], link: 'https://kayfa.io' },
+    { title: 'Kayfa Academy Website', desc: "Kayfa Academy's website, developed and maintained by Ahmed as Full-Stack Developer.", tech: ['React.js', 'TypeScript', 'Node.js', 'REST APIs', 'JWT Auth', 'MongoDB'], frontend: ['React.js', 'TypeScript'], backend: ['Node.js', 'REST APIs', 'JWT Auth', 'MongoDB'], images: ['/kayfa-academy.jpg'], link: 'https://kayfa.io' },
+    { title: 'NGen Academy Website', desc: "Kids' coding academy website, built end-to-end by Ahmed as Full-Stack Developer.", tech: ['Next.js 16', 'Tailwind CSS', 'NextAuth', 'MongoDB', 'REST APIs'], frontend: ['Next.js 16', 'Tailwind CSS'], backend: ['NextAuth', 'MongoDB', 'REST APIs'], images: ['/ngen-academy.jpg'], link: 'https://ngenacademy.io' },
+    { title: 'Social App', desc: 'Social application built with React 19 — validated auth flows, an API-driven newsfeed, post management and skeleton loaders.', tech: ['React 19', 'Tailwind CSS', 'Axios', 'React Router', 'React Hook Form', 'Zod'], frontend: ['React 19', 'Tailwind CSS'], backend: ['REST API', 'JWT Auth'], images: ['/social-app.jpg'], link: 'https://social-app-bay-one.vercel.app/' },
+    { title: 'Adasah', desc: 'Arabic photography blog platform with a fully responsive RTL layout, filtering, pagination and interactive article pages.', tech: ['React 19', 'Tailwind CSS', 'Framer Motion', 'Vite'], frontend: ['React 19', 'Tailwind CSS', 'Framer Motion'], backend: null, images: ['/adasah.jpg'], link: 'https://adasa-rose.vercel.app/' },
+    { title: 'FreshCart', desc: 'E-commerce website built with Next.js 16, TypeScript, Redux Toolkit, NextAuth and shadcn.', tech: ['Next.js 16', 'TypeScript', 'Redux Toolkit', 'NextAuth', 'shadcn'], frontend: ['Next.js 16', 'TypeScript', 'Redux Toolkit'], backend: ['Next.js API Routes', 'NextAuth'], images: ['/freshcart.jpg'], link: 'https://fresh-cart-website-sooty.vercel.app/' },
   ];
 
   // Skills Data
@@ -734,8 +734,9 @@ const App = () => {
           <Row className="g-4">
             {projects.map((project, idx) => (
               <Col lg={4} md={6} key={idx}>
-                <div 
-                  className="project-card glass-card" 
+                <div
+                  className="project-card glass-card"
+                  style={{ height: '100%' }}
                   onClick={() => handleProjectClick(project)}
                   onMouseMove={(e) => {
                     const rect = e.currentTarget.getBoundingClientRect();
@@ -747,7 +748,7 @@ const App = () => {
                 >
                   
                   {/* Image Area */}
-                  <div className="card-image-wrapper">
+                  <div className="card-image-wrapper" style={{ height: '190px', flexShrink: 0 }}>
                     <img src={project.images[0]} alt={project.title} className="project-img" />
                     <div className="img-overlay"></div>
                     
@@ -794,7 +795,18 @@ const App = () => {
                     </div>
                     
                     <p className="project-description">{project.desc}</p>
-                    
+
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '1rem' }}>
+                      <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.5rem', flexWrap: 'wrap' }}>
+                        <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#60a5fa', textTransform: 'uppercase', letterSpacing: '0.5px', minWidth: '64px' }}>Frontend</span>
+                        <span style={{ fontSize: '0.85rem', color: '#cbd5e1' }}>{project.frontend.join(' · ')}</span>
+                      </div>
+                      <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.5rem', flexWrap: 'wrap' }}>
+                        <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#a78bfa', textTransform: 'uppercase', letterSpacing: '0.5px', minWidth: '64px' }}>Backend</span>
+                        <span style={{ fontSize: '0.85rem', color: '#cbd5e1' }}>{project.backend ? project.backend.join(' · ') : 'Static site — client-side only'}</span>
+                      </div>
+                    </div>
+
                     <div className="project-tech">
                       {project.tech.map((t, i) => (
                         <span key={i}>{t}</span>
