@@ -112,8 +112,6 @@ const App = () => {
     <div className="app-container">
       {/* Background Effects */}
       <div className="noise-overlay"></div>
-      <div className="gradient-orb orb-1"></div>
-      <div className="gradient-orb orb-2"></div>
 
       {/* --- FLOATING DOCK NAVIGATION --- */}
       <nav className="floating-dock">
@@ -155,28 +153,6 @@ const App = () => {
       >
         {/* --- Ambient Background Effects --- */}
         <div className="absolute top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none">
-          {/* Massive Glow Top Left */}
-          <div style={{
-            position: 'absolute',
-            top: '-20%',
-            left: '-10%',
-            width: '800px',
-            height: '800px',
-            background: 'radial-gradient(circle, rgba(99, 102, 241, 0.2), transparent)',
-            borderRadius: '50%',
-            filter: 'blur(120px)'
-          }} />
-          {/* Secondary Glow Bottom Right */}
-          <div style={{
-            position: 'absolute',
-            bottom: '10%',
-            right: '10%',
-            width: '600px',
-            height: '600px',
-            background: 'radial-gradient(circle, rgba(168, 85, 247, 0.1), transparent)',
-            borderRadius: '50%',
-            filter: 'blur(100px)'
-          }} />
           
           {/* Grid Pattern Overlay */}
           <div style={{
@@ -250,19 +226,11 @@ const App = () => {
                 color: 'white'
               }}>
                 Designing the <br />
-                <span style={{
-                  background: 'linear-gradient(to right, white, rgba(200, 200, 200, 0.8), rgba(100, 100, 100, 0.6))',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent',
-                  backgroundClip: 'text'
-                }}>Future with</span>
+                <span style={{ color: 'white' }}>Future with</span>
                 <span style={{
                   display: 'block',
                   marginTop: '0.5rem',
-                  background: 'linear-gradient(to right, #60a5fa, #a78bfa)',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent',
-                  backgroundClip: 'text'
+                  color: '#60a5fa'
                 }}>
                   Intelligent Systems.
                 </span>
@@ -624,7 +592,7 @@ const App = () => {
               </div>
 
               <h2 className="section-title" style={{ marginBottom: '0' }}>
-          About <span style={{ background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>Me</span>
+          About <span style={{ color: '#60a5fa' }}>Me</span>
               </h2>
               <span style={{ color: '#a1a1aa', fontSize: '0.85rem', fontWeight: 600, letterSpacing: '1px', textTransform: 'uppercase', display: 'block', marginBottom: '0.75rem' }}>introduction</span>
             </div>
@@ -720,7 +688,7 @@ const App = () => {
                 }}>Showcase</span>
               </div>
               <h2 className="section-title mb-0">
-                Featured <span style={{ background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>Projects</span>
+                Featured <span style={{ color: '#60a5fa' }}>Projects</span>
               </h2>
             </div>
             <a href="https://github.com/Ahmed-adel23" target="_blank" rel="noopener noreferrer" className="github-btn">
@@ -869,7 +837,7 @@ const App = () => {
               Expertise
             </span>
             <h2 className="section-title mb-0">
-              Technical <span style={{ background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>Arsenal</span>
+              Technical <span style={{ color: '#60a5fa' }}>Arsenal</span>
             </h2>
             <p style={{ color: '#94a3b8', fontSize: '1rem', marginTop: '1rem', maxWidth: '600px', margin: '1rem auto 0', lineHeight: 1.6 }}>
               A comprehensive suite of technologies optimized for scalable, modern web applications.
@@ -952,7 +920,7 @@ const App = () => {
                 <div style={{ position: 'relative', zIndex: 10, padding: '4rem 2rem' }}>
                   <h2 style={{ fontSize: 'clamp(2rem, 5vw, 3.5rem)', fontWeight: 800, color: 'white', marginBottom: '1.5rem', textAlign: 'center', letterSpacing: '-0.02em', lineHeight: 1.1 }}>
                     Let's Build Something <br />
-                    <span style={{ background: 'linear-gradient(135deg, #60a5fa, #c084fc, #60a5fa)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text', backgroundSize: '200% auto' }}>
+                    <span style={{ color: '#60a5fa' }}>
                       Extraordinary.
                     </span>
                   </h2>
@@ -968,7 +936,7 @@ const App = () => {
                       onClick={handleCopyEmail}
                       className="contact-btn-primary"
                       style={{
-                        background: copied ? '#10b981' : 'linear-gradient(135deg, #6366f1, #8b5cf6)',
+                        background: copied ? '#10b981' : '#2563eb',
                         color: 'white'
                       }}
                     >
