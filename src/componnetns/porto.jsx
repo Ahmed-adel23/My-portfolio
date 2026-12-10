@@ -603,7 +603,7 @@ const App = () => {
             <div className="bento-item glass-card" style={{ gridColumn: 'span 12' }} data-aos="fade-up">
               <h3 className="about-heading">Who Am I?</h3>
               <p className="about-text mt-3">
-                Full-Stack Developer with hands-on experience building scalable, responsive and user-friendly web applications. Skilled in React.js, TypeScript, Node.js, Express.js and RESTful APIs, with database integration using MongoDB and MySQL. Experienced in front-end interfaces, back-end services, authentication systems, CRUD operations and API integrations — with a focus on clean code, application architecture and modern web development practices.
+                Full-Stack Developer with 3+ years of experience building scalable, responsive and user-friendly web applications. Skilled in React.js, TypeScript, Node.js, Express.js and RESTful APIs, with database integration using MongoDB and MySQL. Experienced in front-end interfaces, back-end services, authentication systems, CRUD operations and API integrations — with a focus on clean code, application architecture and modern web development practices.
               </p>
             </div>
 
