@@ -23,6 +23,7 @@ const App = () => {
     { title: 'Social App', desc: 'Social application built with React 19 — validated auth flows, an API-driven newsfeed, post management and skeleton loaders.', badge: 'Full-Stack', tech: ['React 19', 'Tailwind CSS', 'Axios', 'React Router', 'React Hook Form', 'Zod'], frontend: ['React 19', 'Tailwind CSS'], backend: ['REST API', 'JWT Auth'], images: ['/social-app.jpg'], link: 'https://social-app-bay-one.vercel.app/' },
     { title: 'Adasah', desc: 'Arabic photography blog platform with a fully responsive RTL layout, filtering, pagination and interactive article pages.', badge: 'Frontend', tech: ['React 19', 'Tailwind CSS', 'Framer Motion', 'Vite'], frontend: ['React 19', 'Tailwind CSS', 'Framer Motion'], backend: null, images: ['/adasah.jpg'], link: 'https://adasa-rose.vercel.app/' },
     { title: 'FreshCart', desc: 'E-commerce website built with Next.js 16, TypeScript, Redux Toolkit, NextAuth and shadcn.', badge: 'Full-Stack', tech: ['Next.js 16', 'TypeScript', 'Redux Toolkit', 'NextAuth', 'shadcn'], frontend: ['Next.js 16', 'TypeScript', 'Redux Toolkit'], backend: ['Next.js API Routes', 'NextAuth'], images: ['/freshcart.jpg'], link: 'https://fresh-cart-website-sooty.vercel.app/' },
+    { title: 'Brand Aid', desc: 'Internal event registration website for Brand Aid Advertising — PlayStation competition sign-up with a multi-step form, dashboard and EmailJS confirmations.', badge: 'Frontend', tech: ['React 19', 'Tailwind CSS', 'Framer Motion', 'EmailJS', 'React Router'], frontend: ['React 19', 'Tailwind CSS', 'Framer Motion'], backend: ['EmailJS'], images: ['/brand-aid.jpg'], link: 'https://brand-aid-eta.vercel.app' },
   ];
 
   // Skills Data
@@ -752,7 +753,52 @@ const App = () => {
                     <img src={project.images[0]} alt={project.title} className="project-img" />
                     <div className="img-overlay"></div>
                     
-                    {/* Badges are baked into the mockup image (category top-left, Featured top-right) */}
+                    {/* Badges as real components outside the image */}
+                    <div style={{
+                      position: 'absolute',
+                      top: 14,
+                      left: 14,
+                      background: 'rgba(13, 48, 44, 0.88)',
+                      backdropFilter: 'blur(12px)',
+                      color: '#2DD4BF',
+                      fontSize: '0.7rem',
+                      fontWeight: 700,
+                      padding: '6px 12px',
+                      borderRadius: '100px',
+                      border: '1px solid rgba(45, 212, 191, 0.4)',
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: '0.4rem',
+                      zIndex: 10
+                    }}>
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                      </svg>
+                      Web / {project.badge}
+                    </div>
+                    <div style={{
+                      position: 'absolute',
+                      top: 14,
+                      right: 14,
+                      background: 'rgba(42, 31, 10, 0.88)',
+                      backdropFilter: 'blur(12px)',
+                      color: '#FBBF24',
+                      fontSize: '0.7rem',
+                      fontWeight: 700,
+                      padding: '6px 12px',
+                      borderRadius: '100px',
+                      border: '1px solid rgba(251, 191, 36, 0.4)',
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: '0.4rem',
+                      zIndex: 10
+                    }}>
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <path d="M12 2L15.09 8.26H22L17.41 12.04L19.5 18.26L12 14.47L4.5 18.26L6.59 12.04L2 8.26H8.91L12 2Z" />
+                      </svg>
+                      Featured
+                    </div>
 
                     {/* AI Badge for specific projects */}
                     {(project.title.includes('Rental') || project.title.includes('Computer Vision')) && (
