@@ -245,7 +245,9 @@ const App = () => {
                 marginBottom: '2.5rem',
                 maxWidth: '600px'
               }}>
-                I am <strong style={{ color: 'white' }}>Ahmed Adel Abd Elhameed</strong>, a Computer Science graduate from Zagazig University (GPA: 3.0/4.0) and <span style={{ color: '#60a5fa' }}>Full-Stack Developer at Kayfa Academy</span>, building scalable, responsive web applications with <span style={{ color: '#60a5fa' }}>React.js, TypeScript and Node.js</span>.
+                I am <strong style={{ color: 'white' }}>Ahmed Adel Abd Elhameed</strong>, a Computer Science graduate from Zagazig University (GPA: 3.0/4.0) and{' '}
+                <span style={{ color: '#60a5fa' }}>Full-Stack Developer at Kayfa Academy</span>, building scalable, responsive web applications with{' '}
+                <span style={{ color: '#60a5fa' }}>React.js, TypeScript and Node.js</span>.
               </p>
 
               {/* 4. Action Buttons */}
@@ -969,6 +971,13 @@ const App = () => {
                       Chat on WhatsApp
                     </a>
                   </div>
+
+                  {/* Visible Email Address */}
+                  <p style={{ textAlign: 'center', marginBottom: '2rem', fontSize: '1rem' }}>
+                    <a href="mailto:AhmedAdelgxhero@gmail.com" style={{ color: '#60a5fa', textDecoration: 'none', fontWeight: 500 }}>
+                      AhmedAdelgxhero@gmail.com
+                    </a>
+                  </p>
 
                   {/* Footer Social Links */}
                   <div className="contact-social-links">
